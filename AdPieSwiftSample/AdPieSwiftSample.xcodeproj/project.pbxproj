@@ -7,15 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B5F4C63231D80EECBABD4209 /* Pods_AdPieSwiftSample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4448E27564BFB7F9AA243DD3 /* Pods_AdPieSwiftSample.framework */; };
+		622A297B30C125B900BF8505 /* spm-adpie-framework in Frameworks */ = {isa = PBXBuildFile; productRef = 622A297A30C125B900BF8505 /* spm-adpie-framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		1FAE2BD5844630FA986C5E2C /* Pods-AdPieSwiftSample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AdPieSwiftSample.release.xcconfig"; path = "Target Support Files/Pods-AdPieSwiftSample/Pods-AdPieSwiftSample.release.xcconfig"; sourceTree = "<group>"; };
-		4448E27564BFB7F9AA243DD3 /* Pods_AdPieSwiftSample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AdPieSwiftSample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		B0CD3E6756AD9FDF5F5144E1 /* Pods-AdPieSwiftSample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AdPieSwiftSample.debug.xcconfig"; path = "Target Support Files/Pods-AdPieSwiftSample/Pods-AdPieSwiftSample.debug.xcconfig"; sourceTree = "<group>"; };
-		DF0B79C42EE90413000D0A50 /* AdPieXFramework.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AdPieXFramework.xcframework; path = "../AdPiex-iOS-SDK-Release/AdPieXFramework.xcframework"; sourceTree = "<group>"; };
-		DF0B79DF2EE9106F000D0A50 /* AdPieXFramework.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = AdPieXFramework.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DF7C700F2EE821FD00C5EB58 /* AdPieSwiftSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AdPieSwiftSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -45,28 +40,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B5F4C63231D80EECBABD4209 /* Pods_AdPieSwiftSample.framework in Frameworks */,
+				622A297B30C125B900BF8505 /* spm-adpie-framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		B3D6DD6209EFA55448391BFF /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				B0CD3E6756AD9FDF5F5144E1 /* Pods-AdPieSwiftSample.debug.xcconfig */,
-				1FAE2BD5844630FA986C5E2C /* Pods-AdPieSwiftSample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		DF0B79C32EE90413000D0A50 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				DF0B79DF2EE9106F000D0A50 /* AdPieXFramework.framework */,
-				DF0B79C42EE90413000D0A50 /* AdPieXFramework.xcframework */,
-				4448E27564BFB7F9AA243DD3 /* Pods_AdPieSwiftSample.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -77,7 +60,6 @@
 				DF7C70112EE821FD00C5EB58 /* AdPieSwiftSample */,
 				DF0B79C32EE90413000D0A50 /* Frameworks */,
 				DF7C70102EE821FD00C5EB58 /* Products */,
-				B3D6DD6209EFA55448391BFF /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -96,7 +78,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DF7C70222EE821FF00C5EB58 /* Build configuration list for PBXNativeTarget "AdPieSwiftSample" */;
 			buildPhases = (
-				FC9B0E3D3D3A9C8C1829C11C /* [CP] Check Pods Manifest.lock */,
 				DF7C700B2EE821FD00C5EB58 /* Sources */,
 				DF7C700C2EE821FD00C5EB58 /* Frameworks */,
 				DF7C700D2EE821FD00C5EB58 /* Resources */,
@@ -109,6 +90,9 @@
 				DF7C70112EE821FD00C5EB58 /* AdPieSwiftSample */,
 			);
 			name = AdPieSwiftSample;
+			packageProductDependencies = (
+				622A297A30C125B900BF8505 /* spm-adpie-framework */,
+			);
 			productName = AdPieSwiftSample;
 			productReference = DF7C700F2EE821FD00C5EB58 /* AdPieSwiftSample.app */;
 			productType = "com.apple.product-type.application";
@@ -137,6 +121,9 @@
 			);
 			mainGroup = DF7C70062EE821FD00C5EB58;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				622A297930C125B900BF8505 /* XCRemoteSwiftPackageReference "AdPie-iOS-SDK" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DF7C70102EE821FD00C5EB58 /* Products */;
 			projectDirPath = "";
@@ -157,31 +144,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		FC9B0E3D3D3A9C8C1829C11C /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AdPieSwiftSample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		DF7C700B2EE821FD00C5EB58 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -195,7 +157,6 @@
 /* Begin XCBuildConfiguration section */
 		DF7C70232EE821FF00C5EB58 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B0CD3E6756AD9FDF5F5144E1 /* Pods-AdPieSwiftSample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -231,7 +192,6 @@
 		};
 		DF7C70242EE821FF00C5EB58 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1FAE2BD5844630FA986C5E2C /* Pods-AdPieSwiftSample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -408,6 +368,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		622A297930C125B900BF8505 /* XCRemoteSwiftPackageReference "AdPie-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gomfactory/AdPie-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		622A297A30C125B900BF8505 /* spm-adpie-framework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 622A297930C125B900BF8505 /* XCRemoteSwiftPackageReference "AdPie-iOS-SDK" */;
+			productName = "spm-adpie-framework";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DF7C70072EE821FD00C5EB58 /* Project object */;
 }
