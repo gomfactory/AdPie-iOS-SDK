@@ -17,10 +17,10 @@ private enum TargetName {
 // MARK: - Release Info
 
 private enum Release {
-    static let tag = "1.8.0"
+    static let tag = "1.8.1"
     static let asset = "AdPieSDK.xcframework.zip"
     static let assetURL = "https://github.com/gomfactory/AdPie-iOS-SDK/releases/download/\(tag)/\(asset)"
-    static let checksum = "33ad35dbe9368ddf828823681fe20295efe20a14814755ed0d573ac2f91661ba"
+    static let checksum = "814e03963030652586fff3cda10c965fc0cd7f10855375cb0cf7722a51ffa29b"
 }
 
 // MARK: - Package

@@ -28,6 +28,9 @@ xcuserdata/
 # CocoaPods
 Pods/
 *.xcworkspace
-AdPieSwiftSample/Podfile.lock
-AdPieSample/Podfile.lock
+!/Sample/*/*.xcodeproj/project.xcworkspace/
+/Sample/*/*.xcodeproj/project.xcworkspace/*
+!/Sample/*/*.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+Sample/AdPieSwiftSample/Podfile.lock
+Sample/AdPieSample/Podfile.lock
 .DS_Store
